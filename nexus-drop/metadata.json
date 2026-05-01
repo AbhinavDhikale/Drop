@@ -1,6 +1,0 @@
-{
-  "name": "Nexus Drop",
-  "description": "Ultra-fast, offline-capable peer-to-peer file transfer using WebRTC.",
-  "requestFramePermissions": ["camera"],
-  "majorCapabilities": []
-}
